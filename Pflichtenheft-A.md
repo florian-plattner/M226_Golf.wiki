@@ -1,0 +1,1 @@
+# Pflichtenheft Kompetenz A
