@@ -1,2 +1,2 @@
 **[[Pflichtenheft A]]**
-  * **[[Auftrag]]**
+  * **[[Pflichtenheft A/Auftrag]]**
