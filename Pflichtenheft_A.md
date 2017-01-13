@@ -9,6 +9,8 @@ Am Anfange des Spieles bekommt der Spieler einige Waffen und eine Ausrüstung. D
 
 Am Schluss muss man gegen den finalen Spieler antreten. Wenn man genug Stark ist, dann gewinnt man, wenn nicht, dann muss mann mehr und mehr trainieren bis man genügend Kraft hat um ihn zu besiegen.
 
+Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Deshalb schreiben wir diese in Java.
+
 ## Zeitplan
 
 
