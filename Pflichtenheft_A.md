@@ -1,10 +1,11 @@
 ## Auftrag
 
-Wir erstellen ein Text-Adventure Spiel. Dabei kann sich der Spieler beliebig frei in alle Himmelsrichtungen bewegen. Beim bewegen wird man auf andere Spieler treffen und diese muss mann besiegen.  
+Wir erstellen ein Text-Adventure Spiel. Dabei kann sich der Spieler beliebig frei in alle Himmelsrichtungen bewegen. Beim bewegen wird man auf andere Spieler treffen und diese muss mann besiegen. 
+ 
 Je nach dem ob man den Kampf gewinnt, wird man stärker oder schwächer.  
 Der Spieler wird auch auf Items zustossen. Diese geben ihm auch extra Stärke.
 
-Am Anfange des Spieles bekommt der Spieler einige Waffen. Dies Kann er im Kampf gegen den Gegner einsetzen. Wenn man den Gegner besiegt, dann bekommt man seine Waffen.
+Am Anfange des Spieles bekommt der Spieler einige Waffen und eine Ausrüstung. Diese Kann er im Kampf gegen den Gegner einsetzen. Wenn man den Gegner besiegt, dann bekommt man seine Waffen.
 
 Am Schluss muss man gegen den finalen Spieler antreten. Wenn man genug Stark ist, dann gewinnt man, wenn nicht, dann muss mann mehr und mehr trainieren bis man genügend Kraft hat um ihn zu besiegen.
 
