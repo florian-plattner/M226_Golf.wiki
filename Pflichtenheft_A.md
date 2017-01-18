@@ -17,4 +17,4 @@ Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Desh
 
 ## Design
 
-![UML](images/UML_A.png)
+![UML](https://github.com/florian-plattner/M226_Golf/wiki/images/UML_A.png)
