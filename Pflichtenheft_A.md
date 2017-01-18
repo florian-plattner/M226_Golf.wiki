@@ -17,5 +17,4 @@ Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Desh
 
 ## Design
 
-![UML](UML_A.svg)
-
+![UML](/images/UML_A.png)
