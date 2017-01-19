@@ -1,7 +1,7 @@
 ## Auftrag
 
 Wir erstellen ein Text-Adventure Spiel. Dabei kann sich der Spieler beliebig frei in alle Himmelsrichtungen bewegen. Beim bewegen wird man auf andere Spieler treffen und diese muss mann besiegen. 
- 
+
 Je nach dem ob man den Kampf gewinnt, wird man stärker oder schwächer.
 
 Der Spieler wird auch auf Items zustossen. Diese geben ihm auch extra Stärke.
@@ -17,4 +17,4 @@ Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Desh
 
 ## Design
 
-![UML](/images/UML_A.png)
+![UML](https://raw.githubusercontent.com/wiki/florian-plattner/M226_Golf/images/UML-A.png)
