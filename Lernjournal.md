@@ -1,0 +1,3 @@
+## 20.01.2017
+
+Ich hatte Probleme das UML Diagramm in Form von einer SVG Datei zu der Github wiki hinzuzufügen. Es stellte sich dann hinaus, dass in Github wikis nur SVGs erlaubt sind, welche von externen Seiten geladen werden. Deshalb musste ich einen gh-pages Branch erstellen und die SVG Datei dort hochladen. Bei dem Github Wiki und dem normalen Repository werden die SVGs nur als Plaintext xml dargestellt, Github pages ist hier die einzige Ausnahme.
