@@ -17,5 +17,4 @@ Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Desh
 
 ## Design
 
-![UML](https://upload.wikimedia.org/wikipedia/en/c/ce/SVG-logo.svg)
-![UML](https://raw.githubusercontent.com/wiki/florian-plattner/M226_Golf/images/UML-A.svg)
+![UML](https://raw.githubusercontent.com/wiki/florian-plattner/M226_Golf/images/UML-A.png)
