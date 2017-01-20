@@ -6,14 +6,14 @@
 
 # 2. Lektion
 
-* [ ] Pflichtenheft für Kompetenzen von A
+* [x] Pflichtenheft für Kompetenzen von A
 
 
 # 3. Lektion
 
-* [ ] UML A
+* [x] UML A
 
 
 # 4. Lektion
 
-* [ ] UML A
+* [x] UML A
