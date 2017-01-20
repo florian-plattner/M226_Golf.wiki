@@ -12,8 +12,6 @@ Am Schluss muss man gegen den finalen Spieler antreten. Wenn man genug Stark ist
 
 Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Deshalb schreiben wir diese in Java.
 
-## Zeitplan
-
 
 ## Design
 
