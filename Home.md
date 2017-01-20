@@ -1,4 +1,4 @@
-**[[Lernjournal]]**
+***[[Lernjournal]]***
 
 ## Planung
 
