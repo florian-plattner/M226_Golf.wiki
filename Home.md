@@ -1,1 +1,4 @@
-# M226
+## Pflichtenheft
+
+**[[Pflichtenheft_A]]**
+  * **[Auftrag](Pflichtenheft_A#Auftrag)**
