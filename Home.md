@@ -14,3 +14,5 @@
   * [[Pflichtenheft_A]]
 
     * [Auftrag](Pflichtenheft_A#Auftrag)
+
+    * [Design](Pflichtenheft_A#Design)
