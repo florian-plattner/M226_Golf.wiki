@@ -5,6 +5,11 @@
 **[[Planung_20.01.2017]]**
 
 
+## Lernjournal
+
+**[[Lernjournal]]**
+
+
 ## Pflichtenheft
 
 **[[Pflichtenheft_A]]**
