@@ -15,4 +15,4 @@
 
   * [[Pflichtenheft_A]]
 
-  * **[Auftrag](Pflichtenheft_A#Auftrag)**
+    * [Auftrag](Pflichtenheft_A#Auftrag)
