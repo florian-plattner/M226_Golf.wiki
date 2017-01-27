@@ -12,6 +12,7 @@
 * Pflichtenheft
 
   * [[Pflichtenheft_A]]
-  * [[Pflichtenheft_B]]
 
     * [Auftrag](Pflichtenheft_A#Auftrag)
+
+  * [[Pflichtenheft_B]]
