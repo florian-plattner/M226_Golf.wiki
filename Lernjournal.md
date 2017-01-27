@@ -6,3 +6,8 @@ Ich hatte Probleme das UML Diagramm in Form von einer SVG Datei zu der Github wi
 ## 23.01.2017
 
 Heute habe ich die Klassen vom UML implementiert, wobei mir noch ein paar Fehler im UML aufgefallen sind. Ich machte auch noch einige Änderungen am Konzept gemacht, beispielsweise gibt es jetzt kein InputListener Interface mehr, denn Player ist sowieso die einzige Klasse, welche es benutzte und der Input sowieso Player spezifisch.
+
+
+## 27.01.2017
+
+Es war geplant einen look around command in das Spiel einzubauen, dieser sollte die Umgebung vom Spieler ausgeben. Um das wollten wir, dass nur das gezeigt wird, was von der Position des Spielers sichtbar ist.
