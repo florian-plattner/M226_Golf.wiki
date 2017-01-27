@@ -1,26 +1,26 @@
 ## 1. Lektion
 
-[x] Planung für Lektionen
-[ ] Look around command fertigstellen
-[ ] Planung Kompetenz B Auftrag
+* [x] Planung für Lektionen
+* [ ] Look around command fertigstellen
+* [ ] Planung Kompetenz B Auftrag
 
 
 ## 2. Lektion
 
-[ ] Implementation von Kompetenz A fertigstellen
-[ ] Wiki einträge zu Kompetenz A fertigseltellen
-[ ] Planung Kompetenz B Auftrag
-[ ] Kompetenz B UML
+* [ ] Implementation von Kompetenz A fertigstellen
+* [ ] Wiki einträge zu Kompetenz A fertigseltellen
+* [ ] Planung Kompetenz B Auftrag
+* [ ] Kompetenz B UML
 
 
 ## 3. Lektion
 
-[ ] (Kompetenz A abgeben)
-[ ] Kompetenz B UML
+* [ ] (Kompetenz A abgeben)
+* [ ] Kompetenz B UML
 
 
 ## 4. Lektion
 
-[ ] (Kompetenz A abgeben)
-[ ] Kompetenz B UML fertigstellen
-[ ] Kompetenz B mit implementation beginnen
+* [ ] (Kompetenz A abgeben)
+* [ ] Kompetenz B UML fertigstellen
+* [ ] Kompetenz B mit implementation beginnen
