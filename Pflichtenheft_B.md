@@ -5,4 +5,4 @@ Wir erweitern unser bestehendes Text-Adventure Programm. Bis jetzt haben wir ein
 Irgendwann wird der Spieler Feinde Treffen und diese muss er besiegen.
 Im Programm der Kompetenz A verwenden wir mehrmals Vererbungen.
 
-In der Kompetenz B wird verlangt, dass wir Abstrakte Klassen implementieren. Auch noch Unit-Tests müssen wir implementieren
+In der Kompetenz B wird verlangt, dass wir Abstrakte Klassen implementieren. Auch die Unit-Tests müssen wir implementieren
