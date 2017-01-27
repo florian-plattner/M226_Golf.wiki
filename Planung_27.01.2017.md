@@ -1,7 +1,7 @@
 ## 1. Lektion
 
 * [x] Planung für Lektionen
-* [ ] Look around command fertigstellen
+* [x] Look around command fertigstellen
 * [ ] Planung Kompetenz B Auftrag
 
 
