@@ -1,1 +1,0 @@
-Implementierung Abstrakte Klassen
