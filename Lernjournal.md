@@ -10,4 +10,9 @@ Heute habe ich die Klassen vom UML implementiert, wobei mir noch ein paar Fehler
 
 ## 27.01.2017
 
-Es war geplant einen look around command in das Spiel einzubauen, dieser sollte die Umgebung vom Spieler ausgeben. Um das wollten wir, dass nur das gezeigt wird, was von der Position des Spielers sichtbar ist.
+Es war geplant einen look around Command in das Spiel einzubauen, dieser sollte die Umgebung vom Spieler ausgeben. Um das wollten wir, dass nur das gezeigt wird, was von der Position des Spielers sichtbar ist. Meine erste Idee war es die Winkel der Kanten aller Objekte zu vergleichen und damit herauszufinden welche Objekte hintereinander liegen. Dies war jedoch schlussendlich komplexer als ich zuerst dachte unteranderem weil es dafür Lists mit den Winkeln von allen Objekten braucht.
+
+
+## 31.01:2017
+
+Ich habe eine verbesserte Variante vom look around Command erstellt. In dieser Version wird bestimmt ob etwas sichtbar ist indem Pixel Linien in alle Richtungen gezogen werden.
