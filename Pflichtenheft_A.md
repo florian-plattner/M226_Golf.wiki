@@ -16,4 +16,4 @@ Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Desh
 ## Design
 
 [![UML](https://florian-plattner.github.io/M226_Golf/images/UML-A.svg)](https://florian-plattner.github.io/M226_Golf/images/UML-A.svg)
-[![UML 1](https://florian-plattner.github.io/M226_Golf/images/UML-A.svg)](https://florian-plattner.github.io/M226_Golf/images/UML-A1.svg)
+[![UML 1](https://florian-plattner.github.io/M226_Golf/images/UML-A1.svg)](https://florian-plattner.github.io/M226_Golf/images/UML-A1.svg)
