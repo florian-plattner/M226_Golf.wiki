@@ -1,12 +1,10 @@
 ## Auftrag
 
-Wir erweitern unser bestehendes Text-Adventure Programm. Bis jetzt haben wir ein ganz normales Text-Adventure Spiel. Der Spieler kann sich frei in jede Himmelsrichtung bewegen.  
+Wir erweitern unser bestehendes Text-Adventure Programm. Der Spieler kann sich frei in jede Himmelsrichtung bewegen.
 
-Irgendwann wird der Spieler Feinde Treffen und diese muss er besiegen.
-Im Programm der Kompetenz A verwenden wir mehrmals Vererbungen.
+In unserem jetzigen Spiel gibt es zwar Feinde, allerdings stehen diese einfach nur herum und tun gar nichts. Diese sollen sich jetzt bewegen und den Spieler angreifen.
 
-In der Kompetenz B wird verlangt, dass wir Abstrakte Klassen implementieren. Auch die Unit-Tests müssen wir implementieren. Und immer wieder das gelernte in der Kompetenz A hier in die Wiki eintragen.
-Auch noch wird verlangt, dass wir den Code gut kommentieren.
+Des weiteren soll es ein modulares Skill System geben mit dem man dem Spieler und den Gegnern neue Fähigkeiten hinzufügen kann.
 
 
 ## Design
