@@ -7,3 +7,6 @@ Im Programm der Kompetenz A verwenden wir mehrmals Vererbungen.
 
 In der Kompetenz B wird verlangt, dass wir Abstrakte Klassen implementieren. Auch die Unit-Tests müssen wir implementieren. Und immer wieder das gelernte in der Kompetenz A hier in die Wiki eintragen.
 Auch noch wird verlangt, dass wir den Code gut kommentieren.
+
+
+## Design
