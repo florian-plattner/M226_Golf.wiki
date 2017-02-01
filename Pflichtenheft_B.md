@@ -10,3 +10,5 @@ Auch noch wird verlangt, dass wir den Code gut kommentieren.
 
 
 ## Design
+
+[![UML](https://florian-plattner.github.io/M226_Golf/images/UML-B.svg)](https://florian-plattner.github.io/M226_Golf/images/UML-B.svg)
