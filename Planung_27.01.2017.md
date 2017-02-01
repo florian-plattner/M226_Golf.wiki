@@ -9,7 +9,7 @@
 
 * [x] Implementation von Kompetenz A fertigstellen
 * [x] Wiki einträge zu Kompetenz A fertigseltellen
-* [ ] Planung Kompetenz B Auftrag
+* [x] Planung Kompetenz B Auftrag
 * [x] Kompetenz B UML
 
 
