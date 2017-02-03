@@ -30,4 +30,4 @@ Die Anwendung sollte in verschiedenen Umgebungen eingesetzt werden können. Desh
 Wir haben den UML Klassendiagramm so erstellt, dass Vererbungen klar ersichtlich sind. Man kann sie klar von den Aggregationen erkennen.
 
 **A2:**
-Wie verwenden mehrmals Vererbungen.
+Wir verwenden mehrmals Vererbungen.
