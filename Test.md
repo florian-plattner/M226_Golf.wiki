@@ -4,4 +4,4 @@ Also sollte sich der Spieler nach Norden, Osten, Süden und Westen bewegen.
 
 
 ***
-**1.1
+** 1.1
