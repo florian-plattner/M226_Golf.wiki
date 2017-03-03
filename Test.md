@@ -38,9 +38,9 @@ Wir stossen auf einen Ork. Wir sollten danach eine Ausgabe erhalten, dass diese 
 ## Testfall 4
 Hier führen wir den 'Attack' aus. Dabei haben wir keinen Ork in der nähe. Also sollten wir eine Ausgabe bekommen.
 
-| Eingabe         | Ausgabe                  | Erwartetes Resultat      | Gültigkeit  |
-| --------------- |:------------------------:| ------------------------:|:-----------:|
-| 'Attack south'  | 'An ork is in your way!' | 'An ork is in your way!' | OK          |
-| 'Attack north'  | 'An ork is in your way!' | 'An ork is in your way!' | OK          |
-| 'Attack east'   | 'An ork is in your way!' | 'An ork is in your way!' | OK          |
-| 'Attack west'   | 'An ork is in your way!' | 'An ork is in your way!' | OK          |
+| Eingabe         | Ausgabe                    | Erwartetes Resultat        | Gültigkeit  |
+| --------------- |:--------------------------:| --------------------------:|:-----------:|
+| 'Attack south'  | 'You didn't hit anything!' | 'You didn't hit anything!' | OK          |
+| 'Attack north'  | 'You didn't hit anything!' | 'You didn't hit anything!' | OK          |
+| 'Attack east'   | 'You didn't hit anything!' | 'You didn't hit anything!' | OK          |
+| 'Attack west'   | 'You didn't hit anything!' | 'You didn't hit anything!' | OK          |
